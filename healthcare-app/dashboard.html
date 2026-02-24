@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadDashboard()">
+
+<div class="container">
+    <h2 id="welcomeText"></h2>
+
+    <div id="patientSection" style="display:none;">
+        <h3>Book Appointment</h3>
+        <select id="doctorSelect"></select>
+        <input type="date" id="appointmentDate">
+        <button id="bookBtn" onclick="bookAppointment()">Book</button>
+    </div>
+
+    <div id="doctorSection" style="display:none;">
+        <h3>Appointments</h3>
+        <ul id="appointmentList"></ul>
+    </div>
+
+    <button id="logoutBtn" onclick="logout()">Logout</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

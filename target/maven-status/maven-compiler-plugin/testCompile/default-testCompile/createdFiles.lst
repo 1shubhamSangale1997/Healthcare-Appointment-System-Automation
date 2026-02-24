@@ -1,0 +1,5 @@
+base\BaseTest.class
+pages\DashboardPage.class
+pages\RegisterPage.class
+tests\FullFlowTest.class
+pages\LoginPage.class

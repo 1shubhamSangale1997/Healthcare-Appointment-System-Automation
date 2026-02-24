@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="15" passed="15" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-24T18:19:01 IST" name="Default suite" finished-at="2026-02-24T18:19:42 IST" duration-ms="41648">
+    <groups>
+    </groups>
+    <test started-at="2026-02-24T18:19:01 IST" name="Default test" finished-at="2026-02-24T18:19:42 IST" duration-ms="41648">
+      <class name="tests.FullFlowTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:01 IST" name="setup" finished-at="2026-02-24T18:19:05 IST" duration-ms="4505" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test01_RegisterPatient()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:05 IST" name="test01_RegisterPatient" finished-at="2026-02-24T18:19:06 IST" duration-ms="761" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test01_RegisterPatient -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:06 IST" name="tearDown" finished-at="2026-02-24T18:19:06 IST" duration-ms="286" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:06 IST" name="setup" finished-at="2026-02-24T18:19:07 IST" duration-ms="1356" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test02_RegisterDoctor()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:07 IST" name="test02_RegisterDoctor" finished-at="2026-02-24T18:19:08 IST" duration-ms="662" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test02_RegisterDoctor -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:08 IST" name="tearDown" finished-at="2026-02-24T18:19:08 IST" duration-ms="172" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:08 IST" name="setup" finished-at="2026-02-24T18:19:10 IST" duration-ms="1360" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test03_LoginPatient()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:10 IST" name="test03_LoginPatient" finished-at="2026-02-24T18:19:11 IST" duration-ms="1239" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test03_LoginPatient -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:11 IST" name="tearDown" finished-at="2026-02-24T18:19:11 IST" duration-ms="179" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:11 IST" name="setup" finished-at="2026-02-24T18:19:12 IST" duration-ms="1348" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test04_LoginDoctor()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:12 IST" name="test04_LoginDoctor" finished-at="2026-02-24T18:19:13 IST" duration-ms="1013" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test04_LoginDoctor -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:13 IST" name="tearDown" finished-at="2026-02-24T18:19:14 IST" duration-ms="548" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:14 IST" name="setup" finished-at="2026-02-24T18:19:15 IST" duration-ms="1223" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test05_InvalidLogin()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:15 IST" name="test05_InvalidLogin" finished-at="2026-02-24T18:19:16 IST" duration-ms="511" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test05_InvalidLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:16 IST" name="tearDown" finished-at="2026-02-24T18:19:16 IST" duration-ms="175" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:16 IST" name="setup" finished-at="2026-02-24T18:19:17 IST" duration-ms="1327" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test06_EmptyLogin()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:17 IST" name="test06_EmptyLogin" finished-at="2026-02-24T18:19:18 IST" duration-ms="334" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test06_EmptyLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:18 IST" name="tearDown" finished-at="2026-02-24T18:19:18 IST" duration-ms="161" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:18 IST" name="setup" finished-at="2026-02-24T18:19:19 IST" duration-ms="1247" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test07_PatientCanSeeDoctorDropdown()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:19 IST" name="test07_PatientCanSeeDoctorDropdown" finished-at="2026-02-24T18:19:20 IST" duration-ms="1269" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test07_PatientCanSeeDoctorDropdown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:20 IST" name="tearDown" finished-at="2026-02-24T18:19:20 IST" duration-ms="174" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:20 IST" name="setup" finished-at="2026-02-24T18:19:22 IST" duration-ms="1275" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test08_BookAppointment()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:22 IST" name="test08_BookAppointment" finished-at="2026-02-24T18:19:23 IST" duration-ms="1392" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test08_BookAppointment -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:23 IST" name="tearDown" finished-at="2026-02-24T18:19:23 IST" duration-ms="154" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:23 IST" name="setup" finished-at="2026-02-24T18:19:25 IST" duration-ms="1406" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test09_DoctorCanViewAppointments()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:25 IST" name="test09_DoctorCanViewAppointments" finished-at="2026-02-24T18:19:27 IST" duration-ms="1931" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test09_DoctorCanViewAppointments -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:27 IST" name="tearDown" finished-at="2026-02-24T18:19:27 IST" duration-ms="420" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:27 IST" name="setup" finished-at="2026-02-24T18:19:28 IST" duration-ms="1384" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test10_LogoutFunctionality()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:28 IST" name="test10_LogoutFunctionality" finished-at="2026-02-24T18:19:29 IST" duration-ms="1047" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test10_LogoutFunctionality -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:29 IST" name="tearDown" finished-at="2026-02-24T18:19:30 IST" duration-ms="175" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:30 IST" name="setup" finished-at="2026-02-24T18:19:31 IST" duration-ms="1763" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test11_MultiplePatientRegistration()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:31 IST" name="test11_MultiplePatientRegistration" finished-at="2026-02-24T18:19:32 IST" duration-ms="871" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test11_MultiplePatientRegistration -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:32 IST" name="tearDown" finished-at="2026-02-24T18:19:32 IST" duration-ms="174" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:32 IST" name="setup" finished-at="2026-02-24T18:19:34 IST" duration-ms="1268" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test12_MultipleDoctorRegistration()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:34 IST" name="test12_MultipleDoctorRegistration" finished-at="2026-02-24T18:19:35 IST" duration-ms="945" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test12_MultipleDoctorRegistration -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:35 IST" name="tearDown" finished-at="2026-02-24T18:19:35 IST" duration-ms="167" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:35 IST" name="setup" finished-at="2026-02-24T18:19:36 IST" duration-ms="1288" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test13_LoginAfterLogout()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:36 IST" name="test13_LoginAfterLogout" finished-at="2026-02-24T18:19:37 IST" duration-ms="1201" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test13_LoginAfterLogout -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:37 IST" name="tearDown" finished-at="2026-02-24T18:19:37 IST" duration-ms="181" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:37 IST" name="setup" finished-at="2026-02-24T18:19:39 IST" duration-ms="1270" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test14_DoctorDashboardLoads()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:39 IST" name="test14_DoctorDashboardLoads" finished-at="2026-02-24T18:19:40 IST" duration-ms="956" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test14_DoctorDashboardLoads -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:40 IST" name="tearDown" finished-at="2026-02-24T18:19:40 IST" duration-ms="183" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:40 IST" name="setup" finished-at="2026-02-24T18:19:41 IST" duration-ms="1227" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test15_PatientDashboardLoads()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:41 IST" name="test15_PatientDashboardLoads" finished-at="2026-02-24T18:19:42 IST" duration-ms="840" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test15_PatientDashboardLoads -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FullFlowTest@3d51f06e]" started-at="2026-02-24T18:19:42 IST" name="tearDown" finished-at="2026-02-24T18:19:42 IST" duration-ms="204" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.FullFlowTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

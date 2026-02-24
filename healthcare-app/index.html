@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Healthcare App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Healthcare App</h2>
+
+    <h3>Register</h3>
+    <input type="text" id="regName" placeholder="Name">
+    <input type="email" id="regEmail" placeholder="Email">
+    <input type="password" id="regPassword" placeholder="Password">
+    <select id="regRole">
+        <option value="patient">patient</option>
+        <option value="doctor">doctor</option>
+    </select>
+    <button id="registerBtn" onclick="register()">Register</button>
+
+    <hr>
+
+    <h3>Login</h3>
+    <input type="email" id="loginEmail" placeholder="Email">
+    <input type="password" id="loginPassword" placeholder="Password">
+    <select id="loginRole">
+        <option value="patient">patient</option>
+        <option value="doctor">doctor</option>
+    </select>
+    <button id="loginBtn" onclick="login()">Login</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
